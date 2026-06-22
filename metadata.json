@@ -1,0 +1,6 @@
+{
+  "name": "SHG Digital",
+  "description": "Secretary Dashboard and financial system for Rural Self Help Groups (SHGs) with secure user tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
